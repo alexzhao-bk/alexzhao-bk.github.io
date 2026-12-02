@@ -7,7 +7,7 @@
         <div class="t">Title of the paper</div>
         <div class="a">Authors. <span class="v">Journal</span>, vol(issue), pages, year.</div>
       </div>
-  To add a talk, copy one <div class="row"> block inside <section id="talks">.
+  To add a news item or a talk, copy one <div class="row"> block inside that section.
   Colors live in the :root block at the top of <style>.
 -->
 <html lang="en">
@@ -66,12 +66,11 @@ p em{font-style:italic}
 .pcs{color:var(--sage);font-weight:600;font-style:normal}
 .intro p{font-size:16px}
 .intro p:first-child{color:var(--ink)}
-.intro p.interests{font-size:14px;color:var(--accent-ink);margin:28px 0 0;padding:14px 0;
-  border-top:1px solid var(--line);border-bottom:1px solid var(--line);line-height:1.95;max-width:none}
+.intro .interests{margin:28px 0 0;padding:16px 0 4px;
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .interests b{display:block;font-size:10.5px;text-transform:uppercase;letter-spacing:1.4px;
-  color:var(--sage);font-weight:600;margin-bottom:5px}
-.interests span{white-space:nowrap;font-weight:600}
-.interests span:not(:last-child)::after{content:" ·";color:var(--sage);font-weight:400;margin-left:4px}
+  color:var(--sage);font-weight:600;margin-bottom:9px}
+.intro .interests p{font-size:14.5px;color:var(--muted);margin-bottom:11px;max-width:70ch;line-height:1.7}
 
 .item{padding:15px 0;border-bottom:1px solid var(--line)}
 .item:last-of-type{border-bottom:none}
@@ -87,6 +86,7 @@ p em{font-style:italic}
 .row .d{color:var(--sage);font-weight:500;font-size:13px;padding-top:1.5px}
 .row .w{font-weight:600}
 .row .s{color:var(--muted);font-size:13.5px;margin-top:1px}
+#news .row .s{margin-top:2px;line-height:1.6}
 
 @media (max-width:860px){
   .wrap{grid-template-columns:1fr}
@@ -107,30 +107,35 @@ p em{font-style:italic}
     <div class="role">PhD Student, Computational Biology<br>University of California, Berkeley</div>
     <nav>
       <a href="#about" class="act">About</a>
-      <a href="#talks">Talks &amp; Posters</a>
+      <a href="#news">News</a>
       <a href="#publications">Publications</a>
+      <a href="#talks">Talks &amp; Posters</a>
     </nav>
     <div class="soc">
       <a href="mailto:alex_zhao@berkeley.edu">alex_zhao@berkeley.edu</a>
       <a href="cv.pdf">Curriculum Vitae</a>
       <a href="https://www.linkedin.com/in/alex-zhao-984aa7105/" target="_blank" rel="noopener">LinkedIn</a>
     </div>
-    <div class="foot">Last updated November 2026</div>
+    <div class="foot">Last updated December 2026</div>
   </aside>
 
   <main>
     <section id="about" class="intro">
-      <p>I am a <a href="https://ccb.berkeley.edu/people/graduate-students/phd-students">PhD candidate</a> in Computational Biology at the University of California, Berkeley, advised by Prof. <a href="https://www2.eecs.berkeley.edu/Faculty/Homepages/nilah.html">Prof. Nilah Ioannidis</a> and <a href="https://binyu.stat.berkeley.edu/">Prof. Bin Yu</a>. My research focuses on developing <span style="color:var(--sage);font-weight:600">reliable and interpretable deep learning models for genomics</span>, with applications in molecular and physiological phenotype prediction, variant effect prediction, and regulatory DNA sequence design. More broadly, I am interested in using these models to better understand gene regulation and inform therapeutic development.</p>
-      <p>Prior to Berkeley, I was a Senior Assistant Scientist at Regeneron Pharmaceuticals. I hold an M.S. in Computational Biology from Carnegie Mellon University, where I was honored to work with and be advised by Prof. Russell Schwartz, and a B.A. in Mathematics and Statistics from Grinnell College.</p>
-      <p class="interests"><b>Research interests</b><span>Deep Learning for Genomics</span> <span>Regulatory Genomics</span> <span>Variant Effect Prediction</span> <span>Regulatory Sequence Design</span> <span>Interpretable Machine Learning</span> <span>Uncertainty Quantification</span></p>
+      <p>I am a <a href="https://ccb.berkeley.edu/people/graduate-students/phd-students">PhD candidate</a> in Computational Biology at the University of California, Berkeley, advised by <a href="https://www2.eecs.berkeley.edu/Faculty/Homepages/nilah.html">Prof. Nilah Ioannidis</a> and <a href="https://binyu.stat.berkeley.edu/">Prof. Bin Yu</a>.</p>
+      <p>Prior to Berkeley, I was a Senior Assistant Scientist at Regeneron Pharmaceuticals. I hold an M.S. in Computational Biology from Carnegie Mellon University, where I was honored to work with and be advised by <a href="https://www.cmu.edu/cbd/people/schwartz.html">Prof. Russell Schwartz</a>, and a B.A. in Mathematics and Statistics from Grinnell College.</p>
+      <div class="interests">
+        <b>Research interests</b>
+        <p>My research focuses on developing and applying biological foundation models to guide experimental design and biological discovery. By integrating model training and fine-tuning with experimental validation, I aim to establish iterative design–test–learn frameworks for acquiring informative training data and designing synthetic biological sequences with potential therapeutic applications.</p>
+        <p>A complementary focus is ensuring that these models support trustworthy biological conclusions. Guided by the Predictability, Computability, and Stability (PCS) framework, I study model interpretability, uncertainty quantification, and robustness to distributional shifts, examining how data variability and modeling choices influence scientific conclusions.</p>
+        <p>Across these directions, the biological domains I am particularly interested in include regulatory DNA design, variant effect prediction, and testable mechanistic hypothesis generation.</p>
+      </div>
     </section>
 
-    <section id="talks">
-      <h2>Talks &amp; Posters</h2>
-      <div class="row"><div class="d">2026</div><div><div class="w">Stability-aware transfer learning for compact and cell-type-specific kidney regulatory element design</div><div class="s">Machine Learning in Computational Biology (MLCB), poster</div></div></div>
-      <div class="row"><div class="d">2026</div><div><div class="w">Evaluation of structural variant effect prediction with AlphaGenome</div><div class="s">Telomere-to-Telomere (T2T) Consortium Meeting, Santa Cruz, poster</div></div></div>
-      <div class="row"><div class="d">2025</div><div><div class="w">Stabilizing protein fitness predictors via the PCS framework</div><div class="s">ICML EXAIT workshop, poster</div></div></div>
-      <div class="row"><div class="d">2024</div><div><div class="w">Spatial transcriptomics in a kidney Alport disease model</div><div class="s">Regeneron Science Poster Session</div></div></div>
+    <section id="news">
+      <h2>News</h2>
+      <div class="row"><div class="d">Nov 2026</div><div><div class="w">Poster at MLCB 2026</div><div class="s">Presented stability-aware transfer learning for compact, cell-type-specific kidney regulatory element design at Machine Learning in Computational Biology.</div></div></div>
+      <div class="row"><div class="d">Jun 2026</div><div><div class="w">Poster at the T2T Consortium Meeting</div><div class="s">Presented an evaluation of structural variant effect prediction with AlphaGenome at the Telomere-to-Telomere Consortium Meeting in Santa Cruz.</div></div></div>
+      <div class="row"><div class="d">Jul 2025</div><div><div class="w">Poster at the ICML EXAIT workshop</div><div class="s">Presented work on stabilizing protein fitness predictors via the PCS framework at ICML.</div></div></div>
     </section>
 
     <section id="publications">
@@ -151,6 +156,14 @@ p em{font-style:italic}
         <div class="t">Assessing the contribution of tumor mutational phenotypes to cancer progression risk</div>
         <div class="a">Tao Y., Rajaraman A., Cui X., Chen H., <b>Zhao Y.</b>, et al. <span class="v">PLoS Computational Biology</span>, 17(3), e1008777, 2021.</div>
       </div>
+    </section>
+
+    <section id="talks">
+      <h2>Talks &amp; Posters</h2>
+      <div class="row"><div class="d">2026</div><div><div class="w">Stability-aware transfer learning for compact and cell-type-specific kidney regulatory element design</div><div class="s">Machine Learning in Computational Biology (MLCB), poster</div></div></div>
+      <div class="row"><div class="d">2026</div><div><div class="w">Evaluation of structural variant effect prediction with AlphaGenome</div><div class="s">Telomere-to-Telomere (T2T) Consortium Meeting, Santa Cruz, poster</div></div></div>
+      <div class="row"><div class="d">2025</div><div><div class="w">Stabilizing protein fitness predictors via the PCS framework</div><div class="s">ICML EXAIT workshop, poster</div></div></div>
+      <div class="row"><div class="d">2024</div><div><div class="w">Spatial transcriptomics in a kidney Alport disease model</div><div class="s">Regeneron Science Poster Session</div></div></div>
     </section>
   </main>
 </div>
